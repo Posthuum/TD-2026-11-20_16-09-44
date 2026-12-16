@@ -232,7 +232,7 @@ MonoBehaviour:
   - rid: 868248420011213573
   - rid: 868248420011213594
   - rid: 868248420011213599
-  m_VersionTimestamp: 639330157099315488
+  m_VersionTimestamp: 639330166074534755
   m_SerializedVersion: 3
   m_DebugInfo: {fileID: 1643243805785532282}
   m_RuntimeGraph: {fileID: 7231103561062083520}
@@ -5854,7 +5854,7 @@ MonoBehaviour:
           m_Value0: 0
           m_Value1: 0
         Name: 
-        m_Value: neJump
+        m_Value: Jump
     - rid: 7323889199064809702
       type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
@@ -6983,8 +6983,8 @@ MonoBehaviour:
           rid: 606420344641421505
         BlackboardGroupReferences: []
         Root:
-          rid: 868248420011213611
-        m_VersionTimestamp: 639330157099315488
+          rid: 868248420011213612
+        m_VersionTimestamp: 639330166074534755
     - rid: 606420344641421505
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
@@ -7095,7 +7095,7 @@ MonoBehaviour:
           m_Value1: 13303937976121299353
         Name: New GameObject
         m_Value: {fileID: 0}
-    - rid: 868248420011213611
+    - rid: 868248420011213612
       type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
         ID:
