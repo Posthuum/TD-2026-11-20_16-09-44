@@ -23,6 +23,9 @@ public partial class SpawnAndWaitDeadAction : Action
     {
         GameObject go = GameObject.Instantiate(Prefab.Value, ParentPosition.Value);
         _instance = go.GetComponent<Destructable>();
+
+        //_instance.CurrentHealth = _instance.health;
+
         _instance.transform.localPosition = Vector3.zero;
         Agent.Value.GetComponent<Destructable>().Invincible = true;
         Collider.Value.SetActive(false);
@@ -32,6 +35,8 @@ public partial class SpawnAndWaitDeadAction : Action
 
     protected override Status OnUpdate()
     {
+        Debug.Log(_instance.CurrentHealth);
+        
         if (_instance.CurrentHealth > 0) return Status.Running;
 
         Agent.Value.GetComponent<Destructable>().Invincible = false;
